@@ -1,6 +1,7 @@
 Available kordapt configuration options
 
 build.gradle
+
 `kordapt{
   
   ....
