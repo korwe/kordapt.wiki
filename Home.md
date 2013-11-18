@@ -1,1 +1,1 @@
-Welcome to the kordapt wiki!
+[Configuration Options](https://github.com/korwe/kordapt/wiki/Configuration-Options "Options available for kordapt configuration")
