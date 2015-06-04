@@ -1,3 +1,3 @@
 ## Task options
-input=""
-pkgExt="dto"
+* input=""
+* pkgExt="dto"
